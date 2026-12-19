@@ -38,7 +38,7 @@
     <dependency>
       <groupId>com.google.cloud.sql</groupId>
       <artifactId>postgres-socket-factory</artifactId>
-      <version>1.31.2</version>
+      <version>1.31.3</version>
     </dependency>
     <dependency>
       <groupId>com.google.apis</groupId>
@@ -56,12 +56,12 @@
     <dependency>
       <groupId>com.sun.xml.bind</groupId>
       <artifactId>jaxb-core</artifactId>
-      <version>4.0.9</version>
+      <version>4.0.10</version>
     </dependency>
     <dependency>
       <groupId>com.sun.xml.bind</groupId>
       <artifactId>jaxb-impl</artifactId>
-      <version>4.0.9</version>
+      <version>4.0.10</version>
     </dependency>
 
     <!-- jackson -->
@@ -73,12 +73,12 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>2.23.0</version>
+      <version>2.23.1</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>2.23.0</version>
+      <version>2.23.1</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
@@ -88,18 +88,18 @@
     <dependency>
       <groupId>com.fasterxml.jackson.dataformat</groupId>
       <artifactId>jackson-dataformat-csv</artifactId>
-      <version>2.23.0</version>
+      <version>2.23.1</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.jackson.dataformat</groupId>
       <artifactId>jackson-dataformat-xml</artifactId>
-      <version>2.23.0</version>
+      <version>2.23.1</version>
     </dependency>
     <!-- jackson java time -->
     <dependency>
       <groupId>com.fasterxml.jackson.datatype</groupId>
       <artifactId>jackson-datatype-jsr310</artifactId>
-      <version>2.23.0</version>
+      <version>2.23.1</version>
     </dependency>
     <dependency>
       <groupId>com.mashape.unirest</groupId>
@@ -220,7 +220,7 @@
     <dependency>
       <groupId>com.google.api-client</groupId>
       <artifactId>google-api-client</artifactId>
-      <version>2.9.3</version>
+      <version>2.9.4</version>
     </dependency>
     <!-- Necessary for above google-api-client to be able to do initial auth, but htmlunit / other dependencies rely
          on newer jetty. Uncomment when you want to do first-time auth. (could not get it to work with exclusions)
@@ -239,12 +239,12 @@
     <dependency>
       <groupId>com.google.auth</groupId>
       <artifactId>google-auth-library-oauth2-http</artifactId>
-      <version>1.59.0</version>
+      <version>1.60.0</version>
     </dependency>
     <dependency>
       <groupId>com.google.oauth-client</groupId>
       <artifactId>google-oauth-client-jetty</artifactId>
-      <version>1.39.0</version>
+      <version>1.40.0</version>
     </dependency>
     <dependency>
       <groupId>com.google.apis</groupId>
@@ -294,7 +294,7 @@
     <dependency>
       <groupId>com.twilio.sdk</groupId>
       <artifactId>twilio</artifactId>
-      <version>13.3.0</version>
+      <version>13.3.1</version>
     </dependency>
 
     <dependency>
@@ -368,7 +368,7 @@
     <plugins>
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
       </plugin>
       <!-- to deploy .jar to heroku: run `mvn clean heroku:deploy` -->
       <plugin>
